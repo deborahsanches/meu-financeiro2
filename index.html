@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Financeiro</title>
+
+    <!-- Conexão com o CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Meu Financeiro</h1>
+        <p>Seu dinheiro organizado em um só lugar.</p>
+    </header>
+
+    <div class="mes">
+        <label for="mesSelecionado">Escolha o mês:</label>
+        <input type="month" id="mesSelecionado">
+    </div>
+
+    <div class="resumo">
+
+        <div class="card">
+            <p>Total de ganhos previstos</p>
+            <h2 class="verde" id="ganhos">R$ 0,00</h2>
+        </div>
+
+        <div class="card">
+            <p>Total de despesas</p>
+            <h2 class="vermelho" id="despesas">R$ 0,00</h2>
+        </div>
+
+        <div class="card">
+            <p>Dinheiro disponível</p>
+            <h2 class="azul" id="disponivel">R$ 0,00</h2>
+        </div>
+
+        <div class="card">
+            <p>Contas pendentes</p>
+            <h2 id="pendentes">R$ 0,00</h2>
+        </div>
+
+    </div>
+
+    <div class="destaque">
+        <p>Saldo previsto depois de tudo</p>
+        <h2 id="saldo">R$ 0,00</h2>
+        <p id="mensagem">Cadastre seus ganhos e despesas.</p>
+    </div>
+
+    <section class="secao">
+
+        <h3>Adicionar ganho</h3>
+
+        <form id="formGanho">
+
+            <input id="nomeGanho"
+                placeholder="Ex: Salário"
+                required>
+
+            <input id="valorGanho"
+                type="number"
+                min="0.01"
+                step="0.01"
+                placeholder="Valor em R$"
+                required>
+
+            <input id="dataGanho"
+                type="date"
+                required>
+
+            <label class="recebido">
+                <input type="checkbox" id="ganhoRecebido">
+                Já recebi esse dinheiro
+            </label>
+
+            <button class="adicionar" type="submit">
+                + Adicionar ganho
+            </button>
+
+        </form>
+
+        <div id="listaGanhos"></div>
+
+    </section>
+
+    <section class="secao">
+
+        <h3>Adicionar despesa</h3>
+
+        <form id="formDespesa">
+
+            <input id="nomeDespesa"
+                placeholder="Ex: Netflix"
+                required>
+
+            <input id="valorDespesa"
+                type="number"
+                min="0.01"
+                step="0.01"
+                placeholder="Valor em R$"
+                required>
+
+            <input id="dataDespesa"
+                type="date"
+                required>
+
+            <button class="adicionar" type="submit">
+                + Adicionar despesa
+            </button>
+
+        </form>
+
+        <div id="listaDespesas"></div>
+
+    </section>
+
+    <section class="secao">
+
+        <h3>Minha análise financeira</h3>
+
+        <div class="analise" id="analise">
+            Cadastre suas informações para começar.
+        </div>
+
+    </section>
+
+</div>
+
+<!-- Conexão com o JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
